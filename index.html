@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="A responsive landing page built with CSS Flexbox.">
+  <title>Responsive Flexbox Template</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="hero" id="home">
+    <nav class="navigation" aria-label="Main navigation">
+      <a class="logo" href="#home">Website Logo</a>
+      <ul>
+        <li><a href="#home">Home</a></li>
+        <li><a href="#work">Products</a></li>
+        <li><a href="#services">About</a></li>
+        <li><a href="#contact">Contacts</a></li>
+      </ul>
+    </nav>
+
+    <div class="hero-content">
+      <h1>Responsive Flexbox Template </h1>
+      <p>A freebie by Tutorialzine.</p>
+      <a class="button" href="#">Download it here</a>
+    </div>
+  </header>
+
+  <main>
+    <section class="section" id="work">
+
+      <h2>Some Of Our Work</h2>
+      <p class="description">Explore a collection of landscapes, from quiet coastlines and open water to mountain valleys and distant blue ridges.</p>
+      <hr class="divider">
+
+      <div class="gallery">
+        <div class="gallery-row">
+          <img class="photo narrow" src="assets/janfried-mountains-10459797_1280.jpg" alt="green mountains" loading="lazy">
+          <img class="photo wide" src="assets/yaomuyu-machhapuchhre-10489623_1280.jpg" alt="mountain peaks" loading="lazy">
+        </div>
+        <div class="gallery-row">
+          <img class="photo wide" src="assets/gmkwon-machapuchare-7172904_1280.jpg" alt="a" loading="lazy">
+          <img class="photo narrow" src="assets/gorkhe1980-birds-3659518_1280.jpg" alt="e" loading="lazy">
+        </div>
+      </div>
+    </section>
+
+    <section class="section muted" id="services">
+      <h2>Features And Services</h2>
+      <p class="description">We help you capture an idea, give it a home on the web, and tell its story clearly.</p>
+      <hr class="divider">
+
+      <div class="services">
+        <article>
+          <h3>Photography</h3>
+          <p>Landscape and project photography for websites, portfolios, and editorial stories.</p>
+        </article>
+        <article>
+          <h3>Web Development</h3>
+          <p>Responsive pages that make your work easy to explore on a phone, tablet, or desktop.</p>
+        </article>
+        <article>
+          <h3>Content Editing</h3>
+          <p>Clear copy and carefully selected images that give each page a consistent voice.</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="section muted" id="contact">
+      <h2>Join Our Newsletter</h2>
+      <p class="description">Get updates about new projects, recent photographs, and tips for building responsive websites.</p>
+      <hr class="divider">
+
+      <form class="newsletter" id="newsletter-form">
+        <label class="visually-hidden" for="email">Email address</label>
+        <input type="email" id="email" placeholder="Email" autocomplete="email" required>
+        <button class="button" type="submit">Subscribe now</button>
+      </form>
+      <p class="form-status" id="newsletter-status" role="status"></p>
+    </section>
+  </main>
+
+  <footer>
+
+    <p>Design reference by <a href="#">Tutorialzine</a>.</p>
+    <p>Photography from <a href="#">Unsplash</a>.</p>
+  </footer>
+</body>
+</html>
